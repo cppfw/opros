@@ -120,7 +120,7 @@ void run(){
 		// TRACE(<< "waiting" << std::endl)
 		utki::assert(ws.wait(std::numeric_limits<uint32_t>::max()), SL);
 		utki::assert(ws.get_triggered().size() == 1, SL);
-		utki::assert(q1.peek_msg(), SL);
+		utki::assert(q1.peek_msg() != nullptr, SL);
 		utki::assert(!q1.peek_msg(), SL);
 
 		thr.join();
